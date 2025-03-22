@@ -8,6 +8,7 @@ This dashboard provides a comprehensive overview of loan distribution, customer 
 ![image](https://github.com/user-attachments/assets/b8c05c40-2538-4b3e-93c6-1d22eb97178f)
 
 KPI
+
 Total Loan Amount:446M
 |Total Customers:39717
 |Average Interest Rate: 12.02%.
