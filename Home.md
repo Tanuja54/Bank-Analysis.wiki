@@ -6,7 +6,8 @@ This dashboard provides a comprehensive overview of loan distribution, customer 
 
 ![image](https://github.com/user-attachments/assets/58983298-acec-4811-ba1e-7c4b73402402)
 
-![image](https://github.com/user-attachments/assets/b8c05c40-2538-4b3e-93c6-1d22eb97178f)
+![image](https://github.com/user-attachments/assets/851a20a0-b779-48e3-accb-6355f585bc11)
+
 
 
 **Key Metrics**
