@@ -10,7 +10,7 @@ This dashboard provides a comprehensive overview of loan distribution, customer 
 
 Key Metrics
 
-Total Loan Amount: 446M | Total Customers: 39.717K | Average Interest Rate: 12.02%
+Total Loan Amount: 446M | Total Customers: 39717 | Average Interest Rate: 12.02%
 
 Key Insights:
 
